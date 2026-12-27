@@ -1,0 +1,1 @@
+var e={"Què hi poses?":{es:`¿Qué pones?`,en:`What goes on it?`,eu:`Zer jarriko duzu?`},"sovint obligatori":{es:`a menudo obligatorio`,en:`often mandatory`,eu:`askotan derrigorrezkoa`}};export{e as default};

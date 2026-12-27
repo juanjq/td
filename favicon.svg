@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- The browser tab's: the mark of scripts/td-icon.svg (ADR 0118) with fewer corners and a taller
+       summit, to be read at 16 px; its white a little blue, not to be lost on a white tab. -->
+  <clipPath id="tile"><rect width="100" height="100" rx="20"/></clipPath>
+  <g>
+    <g clip-path="url(#tile)">
+      <rect width="100" height="100" fill="#2863cb"/>
+      <path fill="#e4edfd" d="M-5 105L-5 48L6 60L19 45L27 47L35 29L42 33L55 14L56 24L43 36L49 58L60 82L70 105Z"/>
+      <path fill="#0e2654" d="M55 14L68 36L84 54L105 78L105 105L69 105L59 82L48 58L42 36L55 24Z"/>
+    </g>
+  </g>
+</svg>

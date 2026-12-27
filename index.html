@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <!-- The app's mark (ADR 0118), with fewer corners than the launcher's to be read at 16 px. A browser keeps an
+         icon by its address and hardly asks for it again: a new drawing, a new «v». -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+    <!-- The phone, installed (ADR 0085): the same mark on its tile. -->
+    <link rel="manifest" href="./app.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-192.png?v=2" />
+    <title>Diari d'entrenament</title>
+    <meta name="theme-color" content="#0c0f13" />
+    <!-- Its ground before the app is read: without it, a white page flashed in the dark theme. -->
+    <style>html{background:#f6f7f9}html[data-theme=dark]{background:#0c0f13}</style>
+    <script>
+      try {
+        const kept = localStorage.getItem("theme");
+        document.documentElement.dataset.theme = kept === "light" || kept === "dark" ? kept : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-CwGU7moZ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/i18n-ofRccIUn.js">
+    <link rel="modulepreload" crossorigin href="./assets/format-DbdU_h6H.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-D6j-_hCX.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

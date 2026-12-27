@@ -1,0 +1,1 @@
+var e=e=>e==null||e===``||e===!1||Array.isArray(e)&&!e.length,t=n=>{if(Array.isArray(n))return n.map(t);if(!n||typeof n!=`object`)return n;let r=Object.entries(n).filter(([,t])=>!e(t));return Object.fromEntries(r.sort(([e],[t])=>e<t?-1:1).map(([e,n])=>[e,t(n)]))},n=(e,n)=>JSON.stringify(t(e))===JSON.stringify(t(n));export{e as n,n as t};

@@ -1,0 +1,1 @@
+import{M as e}from"./format-DbdU_h6H.js";var t=e(),n=new Set,r=!1;function i(e){return r||new MutationObserver(()=>n.forEach(e=>e())).observe(document.documentElement,{attributes:!0,attributeFilter:[`data-theme`]}),r=!0,n.add(e),()=>void n.delete(e)}var a=()=>(0,t.useSyncExternalStore)(i,()=>document.documentElement.dataset.theme);export{a as n,i as t};
